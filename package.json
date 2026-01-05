@@ -84,7 +84,7 @@
         "chai": "^4.2.0",
         "concurrently": "^5.0.0",
         "eslint": "^6.4.0",
-        "jest": "^24.9.0",
+        "jest": "^30.2.0",
         "node-sass": "^4.13.0",
         "nodemon": "^1.19.2",
         "shelljs": "^0.8.3",
